@@ -11,4 +11,5 @@
 
 
 ## Defined microservices
+* [Eureka Server - Server Discovery](https://github.com/ajyanreyu/spring-boot-microservices/wiki/Eureka-Server)
 
