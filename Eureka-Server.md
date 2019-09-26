@@ -32,4 +32,4 @@ The main configuration property to form the cluster is eureka.client.serviceURL.
         fetch-registry: false
  ```
 
-[Eureka Server Repository](https://github.com/ajyanreyu/eureka-server)
+[See Eureka Server Repository](https://github.com/ajyanreyu/eureka-server)
